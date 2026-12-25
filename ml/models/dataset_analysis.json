@@ -1,0 +1,31 @@
+{
+  "dataset_path": "dataset/malicious_phish.csv",
+  "rows": 651191,
+  "columns": 2,
+  "column_names": [
+    "url",
+    "type"
+  ],
+  "missing_values": {
+    "url": 0,
+    "type": 0
+  },
+  "duplicate_urls": 10072,
+  "exact_duplicate_rows": 10066,
+  "conflicting_label_urls": 6,
+  "empty_or_whitespace_urls": 0,
+  "invalid_urls": 47,
+  "class_distribution": {
+    "benign": 428103,
+    "defacement": 96457,
+    "phishing": 94111,
+    "malware": 32520
+  },
+  "class_percentages": {
+    "benign": 65.74,
+    "defacement": 14.81,
+    "phishing": 14.45,
+    "malware": 4.99
+  },
+  "imbalance_ratio_majority_to_minority": 13.16
+}

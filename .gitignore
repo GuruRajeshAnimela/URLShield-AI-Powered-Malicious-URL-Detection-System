@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dataset and large generated model artifacts (exceeds GitHub file limits)
+dataset/*.csv
+*.csv
+ml/models/*.joblib
+ml/models/*.pkl
+
+# Backend runtime / test databases
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & IDE
+.env
+.env.*
+!.env.example
+!**/.env.example
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
